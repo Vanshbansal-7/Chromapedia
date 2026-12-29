@@ -1,4 +1,4 @@
-# 🎨 Chromapedia
+﻿# 🎨 Chromapedia
 
 A beautifully crafted iOS color encyclopedia built with SwiftUI. Explore, mix, and identify colors — all in one app.
 
@@ -76,7 +76,7 @@ Chromapedia.swiftpm/
 ### Option 1: Open in Xcode
 1. Clone this repository
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Chromapedia.git
+   git clone https://github.com/Vanshbansal-7/Chromapedia.git
    ```
 2. Open `Chromapedia.swiftpm` in Xcode
 3. Select your target device (iPhone recommended)
@@ -104,3 +104,4 @@ This project is available under the [MIT License](LICENSE).
 - Built with ❤️ using SwiftUI
 - Color science powered by spectral mixing algorithms
 - Designed for color enthusiasts, designers, and artists
+
