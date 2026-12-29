@@ -3,9 +3,9 @@
 A beautifully crafted iOS color encyclopedia built with SwiftUI. Explore, mix, and identify colors — all in one app.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/explore_color_library.jpeg" width="250" />
-  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/mix_lab.jpeg" width="250" />
-  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/identify_camera.jpeg" width="250" />
+  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/screenshots/explore_color_library.jpeg" width="250" />
+  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/screenshots/mix_lab.jpeg" width="250" />
+  <img src="https://raw.githubusercontent.com/Vanshbansal-7/Chromapedia/main/screenshots/identify_camera.jpeg" width="250" />
 </p>
 
 ## ✨ Features
